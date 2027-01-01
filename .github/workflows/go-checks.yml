@@ -35,7 +35,7 @@ jobs:
         run: go test ./... --cover -coverprofile=coverage.out
 
       - name: 🔍 Run linting
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with:
           version: latest
 
